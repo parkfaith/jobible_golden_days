@@ -2302,5 +2302,41 @@
     "unsplashUrl": "https://unsplash.com/photos/a-plane-flying-in-the-sky-at-sunset-N3dedIIU7mE?utm_source=golden_days&utm_medium=referral",
     "downloadedAt": "2026-11-18T06:38:15.778Z",
     "query": "mountain sunrise colorful landscape"
+  },
+  {
+    "filename": "bg-344.jpg",
+    "unsplashId": "C-to7Iv4lb4",
+    "photographer": "Katie Lambe",
+    "photographerUrl": "https://unsplash.com/@sunnydteam?utm_source=golden_days&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/a-couple-of-large-vases-filled-with-purple-flowers-C-to7Iv4lb4?utm_source=golden_days&utm_medium=referral",
+    "downloadedAt": "2026-11-23T06:56:34.459Z",
+    "query": "wildflowers meadow colorful"
+  },
+  {
+    "filename": "bg-345.jpg",
+    "unsplashId": "IjBX_onCQD8",
+    "photographer": "Aliona Zahrai",
+    "photographerUrl": "https://unsplash.com/@aliona_zahrai?utm_source=golden_days&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/purple-crocuses-blooming-in-a-sunny-field-IjBX_onCQD8?utm_source=golden_days&utm_medium=referral",
+    "downloadedAt": "2026-11-23T06:56:34.870Z",
+    "query": "wildflowers meadow colorful"
+  },
+  {
+    "filename": "bg-346.jpg",
+    "unsplashId": "oipSSwsJtWo",
+    "photographer": "sourmarb",
+    "photographerUrl": "https://unsplash.com/@sourmarb?utm_source=golden_days&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/close-up-of-purple-lupine-flowers-blooming-in-spring-oipSSwsJtWo?utm_source=golden_days&utm_medium=referral",
+    "downloadedAt": "2026-11-23T06:56:35.404Z",
+    "query": "wildflowers meadow colorful"
+  },
+  {
+    "filename": "bg-347.jpg",
+    "unsplashId": "vb_DurDLV4U",
+    "photographer": "sourmarb",
+    "photographerUrl": "https://unsplash.com/@sourmarb?utm_source=golden_days&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/delicate-blue-forget-me-not-flowers-bloom-in-green-foliage-vb_DurDLV4U?utm_source=golden_days&utm_medium=referral",
+    "downloadedAt": "2026-11-23T06:56:35.779Z",
+    "query": "wildflowers meadow colorful"
   }
 ]
