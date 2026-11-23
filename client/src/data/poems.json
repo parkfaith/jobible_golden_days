@@ -943,5 +943,19 @@
     "author": "찰스 웨슬리",
     "source": "주 하나님 지키시며 (1740)",
     "bgImage": "/images/bg-117.jpg"
+  },
+  {
+    "id": 447,
+    "quote": "주 예수 내가 알기 전 날 먼저 사랑했네",
+    "author": "윌리엄 영",
+    "source": "주 예수 내가 알기 전 (1837)",
+    "bgImage": "/images/bg-118.jpg"
+  },
+  {
+    "id": 448,
+    "quote": "구주의 십자가 보혈로 죄 씻음 받기를 원하네",
+    "author": "엘리샤 호프만",
+    "source": "구주의 십자가 보혈로 (1878)",
+    "bgImage": "/images/bg-119.jpg"
   }
 ]
