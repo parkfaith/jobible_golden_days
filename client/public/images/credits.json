@@ -2410,5 +2410,41 @@
     "unsplashUrl": "https://unsplash.com/photos/delicate-pink-roses-blooming-with-green-foliage-background-p5Ntl8s3s8k?utm_source=golden_days&utm_medium=referral",
     "downloadedAt": "2026-11-30T07:30:53.568Z",
     "query": "peony flowers vibrant pink"
+  },
+  {
+    "filename": "bg-356.jpg",
+    "unsplashId": "2EPnX40kvfs",
+    "photographer": "Artists Eyes",
+    "photographerUrl": "https://unsplash.com/@artistseyes?utm_source=golden_days&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/a-red-flower-with-green-leaves-in-the-background-2EPnX40kvfs?utm_source=golden_days&utm_medium=referral",
+    "downloadedAt": "2026-12-02T20:49:21.556Z",
+    "query": "peony flowers vibrant pink"
+  },
+  {
+    "filename": "bg-357.jpg",
+    "unsplashId": "Z7fdk0yGFWA",
+    "photographer": "Ruby Lalor",
+    "photographerUrl": "https://unsplash.com/@rubyphotography?utm_source=golden_days&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/close-up-of-vibrant-pink-roses-in-bloom-Z7fdk0yGFWA?utm_source=golden_days&utm_medium=referral",
+    "downloadedAt": "2026-12-02T20:49:22.081Z",
+    "query": "peony flowers vibrant pink"
+  },
+  {
+    "filename": "bg-358.jpg",
+    "unsplashId": "lUts0NRl2Is",
+    "photographer": "Dmytro Koplyk",
+    "photographerUrl": "https://unsplash.com/@dkoplyk?utm_source=golden_days&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/close-up-of-a-vibrant-pink-rose-against-dark-background-lUts0NRl2Is?utm_source=golden_days&utm_medium=referral",
+    "downloadedAt": "2026-12-02T20:49:22.473Z",
+    "query": "peony flowers vibrant pink"
+  },
+  {
+    "filename": "bg-359.jpg",
+    "unsplashId": "m-zBKI9SqyY",
+    "photographer": "Jasbir Virdi",
+    "photographerUrl": "https://unsplash.com/@jasbirvirdi?utm_source=golden_days&utm_medium=referral",
+    "unsplashUrl": "https://unsplash.com/photos/pink-japanese-anemone-flower-m-zBKI9SqyY?utm_source=golden_days&utm_medium=referral",
+    "downloadedAt": "2026-12-02T20:49:23.052Z",
+    "query": "peony flowers vibrant pink"
   }
 ]
