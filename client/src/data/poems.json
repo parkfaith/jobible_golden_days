@@ -971,5 +971,19 @@
     "author": "아이작 왓츠",
     "source": "나의 사랑하는 주님께 (1709)",
     "bgImage": "/images/bg-359.jpg"
+  },
+  {
+    "id": 468,
+    "quote": "예수 나의 주 나의 친구 되시며 나를 사랑하시네",
+    "author": "헨리 라이트",
+    "source": "예수 나의 주 (1847)",
+    "bgImage": "/images/bg-363.jpg"
+  },
+  {
+    "id": 469,
+    "quote": "주 예수 나를 사랑하사 나를 위해 죽으셨네",
+    "author": "필립 블리스",
+    "source": "주 예수 나를 사랑하사 (1876)",
+    "bgImage": "/images/bg-366.jpg"
   }
 ]
